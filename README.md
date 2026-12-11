@@ -6,7 +6,7 @@
 ---
 
 #### 🛠 Стек и инструменты
-[![My Skills](https://skillicons.dev/icons?i=cpp,cmake,git,github,linux,vscode,clion)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cpp,git,github,vscode)](https://skillicons.dev)
 
 ---
 
@@ -16,10 +16,6 @@
 - Создание первых пет-проектов и контрибьюты в учебные репозитории
 
 ---
-
-#### 📊 Статистика GitHub
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ianconorrr&show_icons=true&theme=tokyonight&hide_border=true&locale=ru)
-
 ---
 
 #### 📫 Как со мной связаться
