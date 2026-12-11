@@ -1,16 +1,27 @@
-## Hi there 👋
+### Привет, я Данила 👋
 
-<!--
-**ianconorrr/ianconorrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студент 1-го курса **ГУАП** по направлению **«Программная инженерия»**. 
+Сейчас погружаюсь в разработку на **C++**, изучаю алгоритмы, структуры данных и основы системного программирования.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠 Стек и инструменты
+[![My Skills](https://skillicons.dev/icons?i=cpp,cmake,git,github,linux,vscode,clion)](https://skillicons.dev)
+
+---
+
+#### 🎯 Фокус на ближайшее время
+- Углубление в современный **C++ (STL, работа с памятью, ООП)**
+- Решение алгоритмических задач и олимпиадное программирование
+- Создание первых пет-проектов и контрибьюты в учебные репозитории
+
+---
+
+#### 📊 Статистика GitHub
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ianconorrr&show_icons=true&theme=tokyonight&hide_border=true&locale=ru)
+
+---
+
+#### 📫 Как со мной связаться
+- **Email:** hokageflou@yandex.ru
+- 
